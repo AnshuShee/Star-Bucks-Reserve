@@ -43,3 +43,4 @@
 - [39] Implement quantity increment, decrement, and removal in Tasting Bag
 - [40] Add complimentary gold-foil Reserve gift box packaging toggle
 - [41] Add interactive order confirmation preview state in CartDrawer
+- [42] Implement Flagship Roastery selector in ReservationModal
