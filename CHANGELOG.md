@@ -39,3 +39,4 @@
 - [35] Add brushed-gold geometric diamond watermark in MembershipSection
 - [36] Implement spring-damped 3D tilt on Starbucks Reserve Black Card
 - [37] Add mouse-driven holographic gold-foil glare overlay on Black Card
+- [38] Add inline Private Reserve Circle concierge email submission state
