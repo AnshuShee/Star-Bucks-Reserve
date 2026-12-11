@@ -6,3 +6,4 @@
 - [2] Configure charcoal velvet #111111 card surface with gold border opacity
 - [3] Configure elevated #161616 hover state with champagne glow
 - [4] Configure 24K metallic gold foil linear gradient utility
+- [5] Configure Cormorant Garamond editorial display serif weights
