@@ -46,3 +46,4 @@
 - [42] Implement Flagship Roastery selector in ReservationModal
 - [43] Add toast notification auto-dismiss stack in TastingBagContext
 - [44] Configure flagship Roastery city grid for Seattle, Shanghai, Milan, NY, Tokyo
+- [45] Clip circular gold-foil emblem to eliminate outer PNG checkerboard
