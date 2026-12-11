@@ -23,3 +23,4 @@
 - [19] Implement dual-mode detection for WebP frames and MP4 video scrubber
 - [20] Add high-DPI devicePixelRatio scaling on HeroPourVideo canvas
 - [21] Add 120-frame ImageBitmap background extraction for zero-seek scrubbing
+- [22] Implement optical cross-dissolve alpha blending between video frames
