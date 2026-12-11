@@ -54,3 +54,4 @@
 - [50] Tune Lenis lerp and wheelMultiplier for silk-smooth scroll response
 - [51] Optimize Reserve3DCanvas gold dust to zero-upload GPU transforms
 - [52] Eliminate full-viewport SVG turbulence layer for higher scroll FPS
+- [53] Add tailless 24K gold SVG delta cursor for desktop pointer-fine devices
