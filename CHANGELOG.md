@@ -31,3 +31,4 @@
 - [27] Add 3D perspective cursor tilt on Reserve menu cards
 - [28] Add real-time radial gold spotlight tracking across card borders
 - [29] Add staggered ScrollTrigger entrance reveal for Reserve menu grid
+- [30] Add rising warm steam and aroma wisps to all six menu photographs
