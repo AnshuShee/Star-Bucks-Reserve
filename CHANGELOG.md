@@ -30,3 +30,4 @@
 - [26] Add 4-category filter tabs with Framer Motion layoutId sliding gold bar
 - [27] Add 3D perspective cursor tilt on Reserve menu cards
 - [28] Add real-time radial gold spotlight tracking across card borders
+- [29] Add staggered ScrollTrigger entrance reveal for Reserve menu grid
