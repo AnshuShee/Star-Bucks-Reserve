@@ -51,3 +51,4 @@
 - [47] Generate 32x32 circular gold-foil favicon.ico
 - [48] Route anchor hash navigation through Lenis smooth scrollTo
 - [49] Remove conflicting CSS scroll-behavior smooth for pure Lenis inertia
+- [50] Tune Lenis lerp and wheelMultiplier for silk-smooth scroll response
