@@ -24,3 +24,4 @@
 - [20] Add high-DPI devicePixelRatio scaling on HeroPourVideo canvas
 - [21] Add 120-frame ImageBitmap background extraction for zero-seek scrubbing
 - [22] Implement optical cross-dissolve alpha blending between video frames
+- [23] Add mix-blend-lighten and elliptical edge mask on Hero pour container
