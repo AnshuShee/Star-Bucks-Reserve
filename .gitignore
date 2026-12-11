@@ -52,3 +52,8 @@ public/videos/
 *.mp4
 *.mov
 *.webm
+
+# allow README showcase banner
+!.github/
+!.github/assets/
+!.github/assets/starbucks-reserve-banner.jpg
