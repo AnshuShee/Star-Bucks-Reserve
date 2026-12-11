@@ -26,3 +26,4 @@
 - [22] Implement optical cross-dissolve alpha blending between video frames
 - [23] Add mix-blend-lighten and elliptical edge mask on Hero pour container
 - [24] Apply directional #080808 edge gradients to blend video borders seamlessly
+- [25] Scale Hero coffee pour presentation for commanding right-half framing
