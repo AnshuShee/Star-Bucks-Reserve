@@ -47,3 +47,4 @@
 - [43] Add toast notification auto-dismiss stack in TastingBagContext
 - [44] Configure flagship Roastery city grid for Seattle, Shanghai, Milan, NY, Tokyo
 - [45] Clip circular gold-foil emblem to eliminate outer PNG checkerboard
+- [46] Generate transparent circular 192x192 icon.png and 180x180 apple-icon.png
