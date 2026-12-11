@@ -94,9 +94,6 @@ npm run build
 
 Open [http://localhost:3000](http://localhost:3000) to experience the application locally.
 
-> [!NOTE]
-> High-resolution beverage photography, videos, and app icons in `public/images/` and `public/videos/` are excluded from Git tracking via `.gitignore` to keep the repository lightweight.
-
 ---
 
 <div align="center">

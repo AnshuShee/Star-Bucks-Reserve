@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  
+  <defs>
+    <linearGradient id="goldFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BF953F"/>
+      <stop offset="25%" stop-color="#FCF6BA"/>
+      <stop offset="50%" stop-color="#B38728"/>
+      <stop offset="75%" stop-color="#FBF5B7"/>
+      <stop offset="100%" stop-color="#AA771C"/>
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCF6BA" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#AA771C" stop-opacity="0.05"/>
+    </linearGradient>
+    <radialGradient id="obsidianGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/>
+      <stop offset="42%" stop-color="#8A631A" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="beanGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#3A2618"/>
+      <stop offset="55%" stop-color="#1A110B"/>
+      <stop offset="100%" stop-color="#090604"/>
+    </radialGradient>
+    <radialGradient id="espressoCrema" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.7"/>
+      <stop offset="45%" stop-color="#7B4B1E" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1A0E07"/>
+    </radialGradient>
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="steamBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="#080808"/>
+  <ellipse cx="800" cy="480" rx="680" ry="380" fill="url(#obsidianGlow)"/>
+  <!-- Rising Golden Steam Wisps -->
+  <g filter="url(#steamBlur)" opacity="0.45">
+    <path d="M520 720 C480 560, 620 460, 560 280 C520 170, 610 100, 590 30" stroke="url(#goldSoft)" stroke-width="26" fill="none" stroke-linecap="round"/>
+    <path d="M800 760 C740 580, 890 430, 810 240 C760 130, 840 70, 820 10" stroke="url(#goldSoft)" stroke-width="34" fill="none" stroke-linecap="round"/>
+    <path d="M1060 730 C1110 560, 970 430, 1040 250 C1080 150, 1010 90, 1035 20" stroke="url(#goldSoft)" stroke-width="22" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Scattered Dark Roasted Coffee Beans with Gold Specular Rim -->
+  
+    <g transform="translate(320 640) rotate(-28) scale(1.15)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(470 710) rotate(18) scale(0.95)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(640 660) rotate(-12) scale(1.25)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(820 720) rotate(32) scale(1.18)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(990 670) rotate(-40) scale(1.05)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(1180 715) rotate(22) scale(1.2)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(1320 635) rotate(-18) scale(0.92)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(550 565) rotate(45) scale(0.85)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(910 575) rotate(-24) scale(0.88)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(730 590) rotate(12) scale(0.92)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(1100 585) rotate(38) scale(0.82)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+    <g transform="translate(410 580) rotate(-52) scale(0.78)">
+      <ellipse cx="0" cy="6" rx="48" ry="33" fill="#000" opacity="0.65"/>
+      <ellipse cx="0" cy="0" rx="46" ry="31" fill="url(#beanGrad)" stroke="#D4AF37" stroke-opacity="0.32" stroke-width="1.2"/>
+      <path d="M-34 -2 C-12 10, 12 -10, 34 2" stroke="#070403" stroke-width="4.2" fill="none" stroke-linecap="round"/>
+      <path d="M-32 -3 C-10 9, 10 -9, 32 1" stroke="#FCF6BA" stroke-opacity="0.22" stroke-width="1" fill="none"/>
+    </g>
+  
+  <!-- Ambient Gold Dust Particles -->
+  <circle cx="140" cy="90" r="1" fill="#FCF6BA" opacity="0.18"/><circle cx="337" cy="221" r="1.9" fill="#FCF6BA" opacity="0.3"/><circle cx="534" cy="352" r="2.8" fill="#FCF6BA" opacity="0.42"/><circle cx="731" cy="483" r="1" fill="#FCF6BA" opacity="0.54"/><circle cx="928" cy="614" r="1.9" fill="#FCF6BA" opacity="0.18"/><circle cx="1125" cy="745" r="2.8" fill="#FCF6BA" opacity="0.3"/><circle cx="1322" cy="216" r="1" fill="#FCF6BA" opacity="0.42"/><circle cx="199" cy="347" r="1.9" fill="#FCF6BA" opacity="0.54"/><circle cx="396" cy="478" r="2.8" fill="#FCF6BA" opacity="0.18"/><circle cx="593" cy="609" r="1" fill="#FCF6BA" opacity="0.3"/><circle cx="790" cy="740" r="1.9" fill="#FCF6BA" opacity="0.42"/><circle cx="987" cy="211" r="2.8" fill="#FCF6BA" opacity="0.54"/><circle cx="1184" cy="342" r="1" fill="#FCF6BA" opacity="0.18"/><circle cx="1381" cy="473" r="1.9" fill="#FCF6BA" opacity="0.3"/><circle cx="258" cy="604" r="2.8" fill="#FCF6BA" opacity="0.42"/><circle cx="455" cy="735" r="1" fill="#FCF6BA" opacity="0.54"/><circle cx="652" cy="206" r="1.9" fill="#FCF6BA" opacity="0.18"/><circle cx="849" cy="337" r="2.8" fill="#FCF6BA" opacity="0.3"/><circle cx="1046" cy="468" r="1" fill="#FCF6BA" opacity="0.42"/><circle cx="1243" cy="599" r="1.9" fill="#FCF6BA" opacity="0.54"/><circle cx="1440" cy="730" r="2.8" fill="#FCF6BA" opacity="0.18"/><circle cx="317" cy="201" r="1" fill="#FCF6BA" opacity="0.3"/><circle cx="514" cy="332" r="1.9" fill="#FCF6BA" opacity="0.42"/><circle cx="711" cy="463" r="2.8" fill="#FCF6BA" opacity="0.54"/><circle cx="908" cy="594" r="1" fill="#FCF6BA" opacity="0.18"/><circle cx="1105" cy="725" r="1.9" fill="#FCF6BA" opacity="0.3"/><circle cx="1302" cy="196" r="2.8" fill="#FCF6BA" opacity="0.42"/><circle cx="179" cy="327" r="1" fill="#FCF6BA" opacity="0.54"/>
+</svg>
