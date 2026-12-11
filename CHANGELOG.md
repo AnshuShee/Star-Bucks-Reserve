@@ -12,3 +12,4 @@
 - [8] Style custom obsidian and vertical gold gradient scrollbar
 - [9] Implement ::after diagonal gold shimmer sweep on primary CTAs
 - [10] Add subtle gold radial backlight halo behind Navbar emblem
+- [11] Refine Navbar transition on scroll to backdrop-blur-xl
