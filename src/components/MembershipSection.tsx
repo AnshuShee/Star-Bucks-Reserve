@@ -80,7 +80,7 @@ export function MembershipSection() {
             className="pointer-events-none absolute -top-32 -right-32 w-96 h-96 rounded-full bg-gold-radial blur-3xl opacity-60"
           />
 
-          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div className="relative z-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Left: Invitation & Concierge Form */}
             <div className="lg:col-span-6">
               <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.26em] text-[#D4AF37] mb-4">

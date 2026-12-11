@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -36,10 +36,12 @@ export function HeritageSection() {
   const visualRef = useRef<HTMLDivElement>(null);
   const textBlockRef = useRef<HTMLDivElement>(null);
   const statRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const hoverVideoRef = useRef<HTMLVideoElement>(null);
+  const [isHovering, setIsHovering] = useState(false);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // Smooth GPU-composited scrub parallax (no heavy pinning or backdrop-blur over WebGL)
+      // Smooth GPU-composited scrub parallax
       gsap.fromTo(
         visualRef.current,
         { y: 36, force3D: true },
@@ -96,6 +98,22 @@ export function HeritageSection() {
     return () => ctx.revert();
   }, []);
 
+  const handleMouseEnter = () => {
+    setIsHovering(true);
+    const vid = hoverVideoRef.current;
+    if (vid) {
+      vid.play().catch(() => {});
+    }
+  };
+
+  const handleMouseLeave = () => {
+    setIsHovering(false);
+    const vid = hoverVideoRef.current;
+    if (vid) {
+      vid.pause();
+    }
+  };
+
   return (
     <section
       id="craft-origin"
@@ -104,21 +122,56 @@ export function HeritageSection() {
     >
       <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 sm:py-32">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center w-full">
-          {/* Left: Double-Gold Hairline Framed Brass Roastery Visual */}
+          {/* Left: Double-Gold Hairline Framed Brass Roastery Visual with Hover Video */}
           <div ref={visualRef} className="lg:col-span-6 relative will-change-transform">
-            <div className="relative p-3 border border-[#D4AF37]/30 bg-[#111111]">
+            <div
+              onMouseEnter={handleMouseEnter}
+              onMouseLeave={handleMouseLeave}
+              data-cursor="pointer"
+              className="relative p-3 border border-[#D4AF37]/30 hover:border-[#D4AF37]/60 transition-colors duration-500 bg-[#111111] group"
+            >
               <div className="relative p-2 border border-[#D4AF37]/20 overflow-hidden aspect-[4/5] bg-[#080808]">
                 <Image
-                  src="/images/craft-roastery.jpg"
+                  src="/images/roastery-reserve.jpg"
                   alt="Polished brass roasting drum and precision pour-over extraction"
                   fill
-                  className="object-cover"
+                  className={`object-cover transition-all duration-700 ease-out ${
+                    isHovering ? "opacity-0 scale-[1.03]" : "opacity-100 scale-100"
+                  }`}
                 />
+
+                {/* Hover-Activated Roastery Extraction Video */}
+                <video
+                  ref={hoverVideoRef}
+                  src="/videos/craft-origin-hover.mp4"
+                  muted
+                  loop
+                  playsInline
+                  preload="auto"
+                  aria-label="Roastery craft extraction video on hover"
+                  className={`absolute inset-0 w-full h-full object-cover brightness-[0.94] contrast-[1.12] transition-opacity duration-700 ease-out pointer-events-none ${
+                    isHovering ? "opacity-100" : "opacity-0"
+                  }`}
+                />
+
                 <div
                   aria-hidden="true"
-                  className="absolute inset-0 bg-gradient-to-t from-[#080808]/80 via-transparent to-transparent"
+                  className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#080808]/85 via-transparent to-transparent"
                 />
-                <div className="absolute bottom-6 left-6 right-6 flex items-center justify-between border-t border-[#D4AF37]/25 pt-4">
+
+                {/* Subtle Status Pill */}
+                <div className="pointer-events-none absolute top-5 right-5 flex items-center gap-2 px-3 py-1 rounded-[4px] bg-[#080808]/75 backdrop-blur-sm border border-[#D4AF37]/35">
+                  <span
+                    className={`w-1.5 h-1.5 rounded-full transition-colors duration-300 ${
+                      isHovering ? "bg-[#FCF6BA] animate-pulse" : "bg-[#D4AF37]/60"
+                    }`}
+                  />
+                  <span className="text-[9px] uppercase tracking-[0.22em] text-[#FCF6BA]/90">
+                    {isHovering ? "Live Ritual" : "Hover to Reveal"}
+                  </span>
+                </div>
+
+                <div className="pointer-events-none absolute bottom-6 left-6 right-6 flex items-center justify-between border-t border-[#D4AF37]/25 pt-4">
                   <span className="text-[10px] uppercase tracking-[0.22em] text-[#FCF6BA]">
                     Roastery Reserve Vault
                   </span>

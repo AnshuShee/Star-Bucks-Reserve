@@ -3,8 +3,8 @@ import { ROASTERY_LOCATIONS } from "@/data/reserveMenu";
 
 export function Footer() {
   return (
-    <footer className="bg-[#080808] border-t border-[#D4AF37]/20 pt-20 pb-12 px-5 sm:px-8">
-      <div className="max-w-7xl mx-auto">
+    <footer className="relative overflow-hidden bg-[#080808] border-t border-[#D4AF37]/20 pt-20 pb-12 px-5 sm:px-8">
+      <div className="relative z-20 max-w-7xl mx-auto">
         {/* Top Crest & Brand Statement */}
         <div className="flex flex-col items-center text-center mb-16">
           <GoldEmblem size={60} glow className="mb-5" />
