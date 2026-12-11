@@ -32,3 +32,4 @@
 - [28] Add real-time radial gold spotlight tracking across card borders
 - [29] Add staggered ScrollTrigger entrance reveal for Reserve menu grid
 - [30] Add rising warm steam and aroma wisps to all six menu photographs
+- [31] Add hover-intensified amber backlight glow behind menu beverages
