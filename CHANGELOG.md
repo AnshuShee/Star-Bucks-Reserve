@@ -41,3 +41,4 @@
 - [37] Add mouse-driven holographic gold-foil glare overlay on Black Card
 - [38] Add inline Private Reserve Circle concierge email submission state
 - [39] Implement quantity increment, decrement, and removal in Tasting Bag
+- [40] Add complimentary gold-foil Reserve gift box packaging toggle
