@@ -14,3 +14,4 @@
 - [10] Add subtle gold radial backlight halo behind Navbar emblem
 - [11] Refine Navbar transition on scroll to backdrop-blur-xl
 - [12] Implement mobile slide-over navigation drawer in obsidian glass
+- [13] Synchronize Hero masked text reveal with preloader split-curtain exit
