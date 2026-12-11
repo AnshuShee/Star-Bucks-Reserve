@@ -50,3 +50,4 @@
 - [46] Generate transparent circular 192x192 icon.png and 180x180 apple-icon.png
 - [47] Generate 32x32 circular gold-foil favicon.ico
 - [48] Route anchor hash navigation through Lenis smooth scrollTo
+- [49] Remove conflicting CSS scroll-behavior smooth for pure Lenis inertia
