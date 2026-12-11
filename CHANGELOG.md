@@ -11,3 +11,4 @@
 - [7] Add dark color-scheme root configuration and warm ivory selection
 - [8] Style custom obsidian and vertical gold gradient scrollbar
 - [9] Implement ::after diagonal gold shimmer sweep on primary CTAs
+- [10] Add subtle gold radial backlight halo behind Navbar emblem
