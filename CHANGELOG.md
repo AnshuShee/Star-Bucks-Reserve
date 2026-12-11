@@ -25,3 +25,4 @@
 - [21] Add 120-frame ImageBitmap background extraction for zero-seek scrubbing
 - [22] Implement optical cross-dissolve alpha blending between video frames
 - [23] Add mix-blend-lighten and elliptical edge mask on Hero pour container
+- [24] Apply directional #080808 edge gradients to blend video borders seamlessly
