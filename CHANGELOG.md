@@ -20,3 +20,4 @@
 - [16] Align left Hero column with radial dark vignette for legibility
 - [17] Tune architectural 4px border-radius across primary and secondary buttons
 - [18] Match Shopping Bag icon button border height with Book Tasting CTA
+- [19] Implement dual-mode detection for WebP frames and MP4 video scrubber
