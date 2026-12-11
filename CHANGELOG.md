@@ -9,3 +9,4 @@
 - [5] Configure Cormorant Garamond editorial display serif weights
 - [6] Configure Plus Jakarta Sans geometric uppercase tracking labels
 - [7] Add dark color-scheme root configuration and warm ivory selection
+- [8] Style custom obsidian and vertical gold gradient scrollbar
