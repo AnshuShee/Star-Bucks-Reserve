@@ -37,3 +37,4 @@
 - [33] Implement GPU-composited force3D scrub parallax in HeritageSection
 - [34] Add scroll-triggered animated counters for <1%, 18 Mins, and 24K stats
 - [35] Add brushed-gold geometric diamond watermark in MembershipSection
+- [36] Implement spring-damped 3D tilt on Starbucks Reserve Black Card
