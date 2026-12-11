@@ -28,3 +28,4 @@
 - [24] Apply directional #080808 edge gradients to blend video borders seamlessly
 - [25] Scale Hero coffee pour presentation for commanding right-half framing
 - [26] Add 4-category filter tabs with Framer Motion layoutId sliding gold bar
+- [27] Add 3D perspective cursor tilt on Reserve menu cards
