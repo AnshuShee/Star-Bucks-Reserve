@@ -44,3 +44,4 @@
 - [40] Add complimentary gold-foil Reserve gift box packaging toggle
 - [41] Add interactive order confirmation preview state in CartDrawer
 - [42] Implement Flagship Roastery selector in ReservationModal
+- [43] Add toast notification auto-dismiss stack in TastingBagContext
