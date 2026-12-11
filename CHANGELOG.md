@@ -35,3 +35,4 @@
 - [31] Add hover-intensified amber backlight glow behind menu beverages
 - [32] Configure double-gold hairline frame around Craft & Origin studio visual
 - [33] Implement GPU-composited force3D scrub parallax in HeritageSection
+- [34] Add scroll-triggered animated counters for <1%, 18 Mins, and 24K stats
