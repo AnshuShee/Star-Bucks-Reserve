@@ -17,3 +17,4 @@
 - [13] Synchronize Hero masked text reveal with preloader split-curtain exit
 - [14] Add vertical 1px animated golden gradient scroll indicator
 - [15] Fade out Hero scroll indicator cleanly via ScrollTrigger scrub
+- [16] Align left Hero column with radial dark vignette for legibility
