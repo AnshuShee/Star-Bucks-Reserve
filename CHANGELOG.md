@@ -18,3 +18,4 @@
 - [14] Add vertical 1px animated golden gradient scroll indicator
 - [15] Fade out Hero scroll indicator cleanly via ScrollTrigger scrub
 - [16] Align left Hero column with radial dark vignette for legibility
+- [17] Tune architectural 4px border-radius across primary and secondary buttons
